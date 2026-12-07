@@ -1,90 +1,66 @@
 [
   {
-    "examId": "qCASQ5xuKtuxUPQkRKCW",
-    "examTitle": "GSRTC Conductor Mock Test 11 2026",
-    "fileName": "exam_qCASQ5xuKtuxUPQkRKCW_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_qCASQ5xuKtuxUPQkRKCW_content.json",
-    "totalQuestions": 100,
+    "examId": "yTZAsyeKdd2eUwZHoPNu",
+    "examTitle": "Ch8 GMVR 1989 MCQs",
+    "fileName": "exam_yTZAsyeKdd2eUwZHoPNu_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_yTZAsyeKdd2eUwZHoPNu_content.json",
+    "totalQuestions": 30,
     "price": 0
   },
   {
-    "examId": "Gzq6rSjOotZ8hagZ4dDr",
-    "examTitle": "GSRTC Conductor Mock Test 10 2026",
-    "fileName": "exam_Gzq6rSjOotZ8hagZ4dDr_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_Gzq6rSjOotZ8hagZ4dDr_content.json",
-    "totalQuestions": 100,
+    "examId": "q5qwo1j9KyU97zT80wPx",
+    "examTitle": "Ch7 MVA 1988 MCQs PYQs",
+    "fileName": "exam_q5qwo1j9KyU97zT80wPx_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_q5qwo1j9KyU97zT80wPx_content.json",
+    "totalQuestions": 60,
     "price": 0
   },
   {
-    "examId": "uwYAyfVkkVsL9mmQjK9q",
-    "examTitle": "GSRTC Conductor Mock Test 09 2026",
-    "fileName": "exam_uwYAyfVkkVsL9mmQjK9q_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_uwYAyfVkkVsL9mmQjK9q_content.json",
-    "totalQuestions": 100,
+    "examId": "PhjncDQrTYXRBtx1SnKo",
+    "examTitle": "Ch6 First Aid MCQs PYQs",
+    "fileName": "exam_PhjncDQrTYXRBtx1SnKo_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_PhjncDQrTYXRBtx1SnKo_content.json",
+    "totalQuestions": 66,
     "price": 0
   },
   {
-    "examId": "RJmR6VVUHtFQRVtNL7Lg",
-    "examTitle": "GSRTC Conductor Mock Test 08 2026",
-    "fileName": "exam_RJmR6VVUHtFQRVtNL7Lg_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_RJmR6VVUHtFQRVtNL7Lg_content.json",
-    "totalQuestions": 100,
+    "examId": "BNoWOqaOLFp9iIzM2aoV",
+    "examTitle": "Ch5 Road Safety MCQs PYQs",
+    "fileName": "exam_BNoWOqaOLFp9iIzM2aoV_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_BNoWOqaOLFp9iIzM2aoV_content.json",
+    "totalQuestions": 73,
     "price": 0
   },
   {
-    "examId": "VdRl0YTbExe5fteb6v7o",
-    "examTitle": "GSRTC Conductor Mock Test 07 2026",
-    "fileName": "exam_VdRl0YTbExe5fteb6v7o_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_VdRl0YTbExe5fteb6v7o_content.json",
-    "totalQuestions": 100,
+    "examId": "1cxUaqsEEW1folkXGaOI",
+    "examTitle": "Ch4 Bhada Patrak MCQs PYQs",
+    "fileName": "exam_1cxUaqsEEW1folkXGaOI_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_1cxUaqsEEW1folkXGaOI_content.json",
+    "totalQuestions": 51,
     "price": 0
   },
   {
-    "examId": "Muy43PN4c1SK7W3ZPzLh",
-    "examTitle": "GSRTC Conductor Mock Test 06 2026",
-    "fileName": "exam_Muy43PN4c1SK7W3ZPzLh_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_Muy43PN4c1SK7W3ZPzLh_content.json",
-    "totalQuestions": 100,
+    "examId": "aAELr8QfMsImfHvMRl0J",
+    "examTitle": "Ch3 Ticket Luggage Math MCQs PYQs",
+    "fileName": "exam_aAELr8QfMsImfHvMRl0J_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_aAELr8QfMsImfHvMRl0J_content.json",
+    "totalQuestions": 123,
     "price": 0
   },
   {
-    "examId": "N4GZCqU0w63Wqps5Yan5",
-    "examTitle": "GSRTC Conductor Mock Test 05 2026",
-    "fileName": "exam_N4GZCqU0w63Wqps5Yan5_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_N4GZCqU0w63Wqps5Yan5_content.json",
-    "totalQuestions": 100,
+    "examId": "pm1ZDGbiyMNKmw4uGUxM",
+    "examTitle": "Ch2 Conductor Duties MCQs PYQs",
+    "fileName": "exam_pm1ZDGbiyMNKmw4uGUxM_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_pm1ZDGbiyMNKmw4uGUxM_content.json",
+    "totalQuestions": 88,
     "price": 0
   },
   {
-    "examId": "IkeuvKeVXpA1KiScS2Xr",
-    "examTitle": "GSRTC Conductor Mock Test 04 2026",
-    "fileName": "exam_IkeuvKeVXpA1KiScS2Xr_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_IkeuvKeVXpA1KiScS2Xr_content.json",
-    "totalQuestions": 100,
-    "price": 0
-  },
-  {
-    "examId": "f9s4XDoXduFKnhHhQjRc",
-    "examTitle": "GSRTC Conductor Mock Test 03 2026",
-    "fileName": "exam_f9s4XDoXduFKnhHhQjRc_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_f9s4XDoXduFKnhHhQjRc_content.json",
-    "totalQuestions": 100,
-    "price": 0
-  },
-  {
-    "examId": "DOn5tgpV5A3h5Ptu97aZ",
-    "examTitle": "GSRTC Conductor Mock Test 02 2026",
-    "fileName": "exam_DOn5tgpV5A3h5Ptu97aZ_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_DOn5tgpV5A3h5Ptu97aZ_content.json",
-    "totalQuestions": 100,
-    "price": 0
-  },
-  {
-    "examId": "AeYIaM90Gw6yax11WnxP",
-    "examTitle": "GSRTC Conductor Mock Test 01 2026",
-    "fileName": "exam_AeYIaM90Gw6yax11WnxP_content.json",
-    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_AeYIaM90Gw6yax11WnxP_content.json",
-    "totalQuestions": 100,
+    "examId": "mPk9m72cm9ppMJh2vNYQ",
+    "examTitle": "Ch1 GSRTC MCQs PYQs",
+    "fileName": "exam_mPk9m72cm9ppMJh2vNYQ_content.json",
+    "contentUrl": "https://piyush5ahir3-cloud.github.io/SEG/exam_mPk9m72cm9ppMJh2vNYQ_content.json",
+    "totalQuestions": 136,
     "price": 0
   }
 ]
